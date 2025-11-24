@@ -1,0 +1,12 @@
+<suite name="IExecution Suite">
+	<listeners>
+		<listener
+			class-name="testNgIExecutionListener.IExecutionListenerExample" />
+	</listeners>
+	<test name="IExecution test">
+		<classes>
+			<class
+				name="testNgIExecutionListener.IExecutionListenerTestCaseExample" />
+		</classes>
+	</test>
+</suite>
